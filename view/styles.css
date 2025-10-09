@@ -1,0 +1,193 @@
+/* =======================
+   WALL OF POWER - Common Styles
+   ======================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+body {
+    background: url('./images/background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #f2f2f2;
+    min-height: 100vh;
+}
+
+/* =======================
+   NAVBAR
+   ======================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.brand {
+    font-size: 1.3rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #f0db4f;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #f2f2f2;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #f0db4f;
+}
+
+/* =======================
+   FORMS
+   ======================= */
+form {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+    width: 320px;
+    margin: 2rem auto;
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="password"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+textarea {
+    resize: none;
+    height: 80px;
+}
+
+input[type="submit"] {
+    background-color: #f0db4f;
+    border: none;
+    color: #000;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #fff;
+    transform: scale(1.05);
+}
+
+/* =======================
+   HEADINGS & TEXT
+   ======================= */
+.heading {
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 2.2rem;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(240, 219, 79, 0.7);
+}
+
+/* =======================
+   LIST OF SHOUTS
+   ======================= */
+ul#listOfShouts {
+    list-style: none;
+    padding: 2rem;
+    margin-top: 1rem;
+}
+
+ul#listOfShouts li {
+    background: rgba(0, 0, 0, 0.5);
+    border-left: 5px solid #f0db4f;
+    padding: 1rem;
+    margin: 0.8rem auto;
+    width: 80%;
+    border-radius: 10px;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+ul#listOfShouts li:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* =======================
+   DESCRIPTION PAGE
+   ======================= */
+.container {
+    max-width: 800px;
+    margin: 3rem auto;
+    padding: 2rem;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+    text-align: center;
+}
+
+.description {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+/* =======================
+   RESPONSIVENESS
+   ======================= */
+@media (max-width: 768px) {
+    .nav-links {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    form {
+        width: 90%;
+    }
+
+    ul#listOfShouts li {
+        width: 95%;
+    }
+}
